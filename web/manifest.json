@@ -1,11 +1,11 @@
 {
-    "name": "project",
-    "short_name": "project",
+    "name": "ChilzBakery",
+    "short_name": "ChilzBakery",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#FFF8F0",
+    "theme_color": "#8B5E3C",
+    "description": "ChilzBakery - Aplikasi Pemesanan Roti & Pastry Artisan.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
